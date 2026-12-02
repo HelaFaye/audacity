@@ -10,6 +10,7 @@ This is a historical Audacity 2.1.1 Mac OS X branch carrying the VI (accessibili
 - Preserve macOS-specific code and legacy compiler/API constraints. Do not apply current Audacity CMake presets, modern source paths, or contemporary dependency assumptions to this historical tree.
 - Keep changes small and attributable. When backporting a fix from a newer Audacity branch, compare the exact source/API baseline and manually adapt only the relevant behavior; do not merge current upstream wholesale.
 - Test the legacy Autotools/configure and Makefile path supported by this tree, and verify the affected behavior in the intended Mac OS X build environment when available. A non-macOS compile is not proof of Mac UI or accessibility behavior.
+- Inspect the CI configuration actually present on this branch (including `.travis.yml`) before adding automation. Extend an active existing job where it fits; do not copy modern GitHub Actions/CMake workflow assumptions from current Audacity or add a duplicate legacy build lane.
 - Retain existing upstream copyright and license notices, especially in imported or modified source. Do not remove notices when adapting accessibility code.
 
 ## Historical-branch handling
