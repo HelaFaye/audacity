@@ -5,7 +5,7 @@ This is a historical Audacity 2.1.1 Mac OS X branch carrying the VI (accessibili
 ## Branch-specific source and compatibility rules
 
 - Read this branch's `README.txt`, `Makefile.am`, `configure.ac`, the affected source files, and the exact branch diff before changing the build or accessibility behavior.
-- The branch's originating change describes the output as a VI-compiled version and explicitly leaves `version.h` unchanged to preserve compatibility with mainstream Audacity 2.1.1. Do not change version identifiers or compatibility strings without an explicit requirement and a review of downstream detection/update behavior.
+- The branch's originating change describes the output as a VI-compiled version and explicitly keeps the mainstream 2.1.1 version identity unchanged for compatibility. Do not change version identifiers or compatibility strings without an explicit requirement; first locate the actual version metadata in this checkout and review downstream detection/update behavior.
 - Keep VI/accessibility behavior distinct from generic UI changes. Trace keyboard focus, track navigation, screen-reader announcements, menu labels, and Mac-specific UI behavior through the actual 2.1.1 call paths before editing.
 - Preserve macOS-specific code and legacy compiler/API constraints. Do not apply current Audacity CMake presets, modern source paths, or contemporary dependency assumptions to this historical tree.
 - Keep changes small and attributable. When backporting a fix from a newer Audacity branch, compare the exact source/API baseline and manually adapt only the relevant behavior; do not merge current upstream wholesale.
