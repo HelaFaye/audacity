@@ -73,5 +73,6 @@ This is a large CMake-based fork of the Audacity desktop audio editor. Keep chan
 - Avoid modifying vendored dependencies under `lib-src` unless the defect belongs there; preserve license notices and consider an upstream patch to the dependency.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `audacity/audacity`.
 
 Audacity is a substantial fork with multiple externally maintained components. Review the parent Audacity repository and the owning upstream project for each relevant lib-src dependency separately.
